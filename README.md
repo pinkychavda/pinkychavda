@@ -1,4 +1,5 @@
-## Hi there 👋
+# Hello, I'm PINKY
+<a href="www.linkedin.com/in/pinky-chavda"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <!--
 **pinkychavda/pinkychavda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
